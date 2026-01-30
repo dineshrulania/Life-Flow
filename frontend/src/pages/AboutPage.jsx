@@ -22,7 +22,7 @@ const AboutPage = () => {
                 <div className="container mx-auto px-6 max-w-4xl text-center">
                     <h2 className="text-3xl font-bold text-red-600 mb-4">From a Project to a Passion</h2>
                     <p className="text-lg leading-relaxed text-gray-700 mb-4">
-                        LiveFlow began as a B.Tech project by Sahil, driven by a passion for using technology to solve meaningful, real-world problems. The challenge was clear: in a medical emergency, the time it takes to find a matching blood donor can be the difference between life and death.
+                        LiveFlow began as a B.Tech project by Dinesh Kumar, driven by a passion for using technology to solve meaningful, real-world problems. The challenge was clear: in a medical emergency, the time it takes to find a matching blood donor can be the difference between life and death.
                     </p>
                     <p className="text-lg leading-relaxed text-gray-700">
                         This platform was designed to be the solution. By creating a direct, instant link between patients and a network of volunteer donors, we aim to dramatically reduce response times and build a stronger, more connected community of life-savers.
