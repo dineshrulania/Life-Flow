@@ -58,7 +58,7 @@ const Footer = () => {
                 {/* Bottom Copyright Bar */}
                 <div className="mt-12 border-t border-gray-700 pt-8 text-center text-gray-500">
                     <p>&copy; {new Date().getFullYear()} LiveFlow. All Rights Reserved.</p>
-                    <p className="text-sm">A B.Tech Project by Sahil.</p>
+                    <p className="text-sm">A B.Tech Project by Dinesh Kumar.</p>
                 </div>
             </div>
         </footer>

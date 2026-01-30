@@ -3,7 +3,7 @@
 LifeFlow is a full-stack MERN web application that connects patients with nearby eligible blood donors during medical emergencies using real-time geolocation and automated notifications.
 
 ## 🔗 Live
-- Frontend: https://lifeflow-seven.vercel.app
+- Frontend: https://life-flow-livid.vercel.app/
 - Backend API: https://lifeflow-ghm3.onrender.com
 
 ---
@@ -44,10 +44,10 @@ LifeFlow is a full-stack MERN web application that connects patients with nearby
 ---
 
 ## 👤 Author
-**Sahil Kumar**  
+**Dinesh Kumar**  
 B.Tech Student | Aspiring Software Development Engineer  
 
-- GitHub: https://github.com/Sahil-kumar2  
-- LinkedIn: https://www.linkedin.com/in/sahil-kumar-873910293  
-- Portfolio: https://portfolio-kappa-pearl-78.vercel.app
+- GitHub: https://github.com/dineshrulania  
+- LinkedIn: https://www.linkedin.com/in/dinesh-rulania-83669528b/ 
+
 
